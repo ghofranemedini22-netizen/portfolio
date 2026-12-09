@@ -1,2 +1,1 @@
 Placez ici les images de vos certificats (voir les noms indiqués dans la section Certifications).
-datacamp-sql.jpg
