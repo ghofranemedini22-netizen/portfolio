@@ -19,7 +19,7 @@ const certs=[
 ["Working with BigQuery","Coursera","Sep 2026","coursera-bigquery.jpg"],
 ["Prompt Engineering","Simplilearn","Mai 2026","simplilearn-prompt.jpg"],
 ["Google Ads for Beginners","Coursera","Mai 2026","coursera-google-ads.jpg"]];
-certGrid.innerHTML=certs.map(c=>`<div class="card cert"><div class="slot empty"><img src="certifs/${c[3]}" alt="${c[0]}" onload="this.parentNode.classList.remove('empty')" onerror="this.parentNode.classList.add('empty')"><span class="ph2">🖼️ Ajouter l'image<br><b>certifs/${c[3]}</b></span></div><span class="yr">${c[2]}</span><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
+certGrid.innerHTML=certs.map(c=>`<div class="card cert"><div class="slot empty"><img src="certifs/${c[3]}" alt="${c[0]}" onload="this.parentNode.classList.remove('empty')" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='${c[3]}'}else this.parentNode.classList.add('empty')"><span class="ph2">🖼️ Ajouter l'image<br><b>certifs/${c[3]}</b></span></div><span class="yr">${c[2]}</span><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
 const lb=document.getElementById("lb");
 function zoom(src){lb.querySelector("img").src=src;lb.classList.add("on")}
 lb.onclick=()=>lb.classList.remove("on");
