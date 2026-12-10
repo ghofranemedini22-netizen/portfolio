@@ -7,10 +7,10 @@ const skills=[
 ["Qualités",["Esprit d'équipe","Esprit d'analyse"]]];
 skillsGrid.innerHTML=skills.map(s=>`<div class="card"><h3>${s[0]}</h3>${T(s[1])}</div>`).join("");
 const projs=[
-["Design d'Interfaces (IHM) – Club Info Lab", "Conception, maquettage et prototypage de l'interface utilisateur (UI/UX) de l'application du club Info Lab. Optimisation des parcours utilisateurs et de l'ergonomie visuelle.", ["UI/UX", "Maquettage", "Prototypage"], "Déc 2025"],
+["ClickSafe TN", "Assistant IA de cybersécurité : chatbot web qui aide à repérer les signes d'arnaques dans les SMS, e-mails et offres commerciales en ligne.", ["HTML/CSS/JS", "API Gemini", "Cybersécurité"], "Nov 2026"],
+["BH SmartCredit", "Plateforme web d'aide à la décision pour les conseillers bancaires : analyse des données clients et agent IA pour faciliter l'évaluation des demandes de crédit.", ["IA", "Web", "Banque"], "Août 2026"],
 ["Projet algorithmique – Gestion des tâches d'un atelier", "Optimisation et ordonnancement des flux de travail. Implémentation de structures de données dynamiques pour la gestion intelligente des priorités.", ["Structures de données", "Ordonnancement"], "Avril 2026"],
-["BH SmartCredit", "Plateforme web d'aide à la décision pour les conseillers bancaires : analyse des données clients et agent IA pour faciliter l'évaluation des demandes de crédit.", ["IA", "Web", "Banque"], "Déc 2024"],
-["ClickSafe TN", "Assistant IA de cybersécurité : chatbot web qui aide à repérer les signes d'arnaques dans les SMS, e-mails et offres commerciales en ligne.", ["HTML/CSS/JS", "API Gemini", "Cybersécurité"], "Nov 2024"]];
+["Design d'Interfaces (IHM) – Club Info Lab", "Conception, maquettage et prototypage de l'interface utilisateur (UI/UX) de l'application du club Info Lab. Optimisation des parcours utilisateurs et de l'ergonomie visuelle.", ["UI/UX", "Maquettage", "Prototypage"], "Déc 2025"]];
 projGrid.innerHTML=projs.map(p=>`<div class="card"><span class="date">${p[3]}</span><h3>${p[0]}</h3><p>${p[1]}</p>${T(p[2])}</div>`).join("");
 const certs=[
 ["Hedera Certified Foundation (HCF)","The Hashgraph Association","Nov 2026","hedera.jpg"],
